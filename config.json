@@ -1,0 +1,8 @@
+{
+  "random_state": 42,
+  "v1_normal_records": 300,
+  "v2_additional_stress_records": 120,
+  "test_size": 0.20,
+  "model_estimators": 150,
+  "registered_model_name": "IndustrialMachineFailureRisk"
+}

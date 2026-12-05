@@ -1,0 +1,11 @@
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+mlruns/
+mlflow.db
+models/*.joblib
+data/*.csv
+reports/metrics.json
+*.pyc
+.DS_Store
